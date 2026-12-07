@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/meok-bs7121-mcp -->
-[![MCP Scorecard: 90/100](https://img.shields.io/badge/proofof.ai-90%2F100-5b21b6)](https://proofof.ai/scorecard/meok-bs7121-mcp.html)
 
 # meok-bs7121-mcp
 
@@ -55,7 +54,6 @@ This repository's source is MIT-licensed and free to self-host.
 
 MIT © 2026 Nicholas Templeman / MEOK AI Labs · [haulage.app](https://haulage.app)
 
-
 ## Configuration
 
 Add to your `claude_desktop_config.json` (Claude Desktop) or your MCP client config:
@@ -79,7 +77,6 @@ Once configured, ask your assistant, for example:
 - "Use `lookup_bs7121_clause` to …"
 - "Use `classify_lift_category` to …"
 - "Use `triage_cpa_hire_vs_contract_lift` to …"
-
 
 <!-- GEO-FOOTER:v1 -->
 
